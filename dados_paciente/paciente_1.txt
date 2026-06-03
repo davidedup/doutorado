@@ -1,0 +1,120 @@
+1. Identificação e Dados Pessoais
+Nome: João Carlos da Silva (fictício)
+Sexo: Masculino
+Data de nascimento / Idade: 12/03/1978 – 47 anos
+Local de nascimento / Procedência: Campina Grande – PB, Brasil
+Estado civil: Casado
+Escolaridade: Ensino médio completo
+
+
+2. Dados Demográficos e Físicos
+Raça/Etnia: Pardo
+Altura: 1,75 m
+Peso: 82 kg
+IMC: 26,8 kg/m² (sobrepeso)
+Pressão arterial: 130/85 mmHg
+Frequência cardíaca: 104 bpm (taquicardia leve)
+Frequência respiratória: 24 irpm (taquipneia)
+Temperatura corporal: 38,6 °C
+Saturação de O₂: 90% em ar ambiente
+
+
+3. História Clínica
+Queixa Principal (QP):
+“Tosse com catarro e febre há alguns dias, com falta de ar.”
+História da Doença Atual (HDA):
+Paciente relata início dos sintomas há aproximadamente 5 dias, com febre diária (até 39 °C), tosse produtiva com expectoração amarelada, dor torácica ventilatório-dependente em hemitórax direito e dispneia progressiva aos esforços moderados. Refere piora nos últimos dois dias, associada a calafrios e mal-estar geral. Nega contato recente com pessoas doentes. Relata melhora parcial da febre com uso de dipirona.
+Antecedentes pessoais:
+Hipertensão arterial sistêmica leve
+Ex-tabagista (15 maços/ano, cessou há 5 anos)
+Nega alergias medicamentosas
+Sem internações prévias recentes
+Antecedentes familiares:
+Pai com histórico de DPOC
+Mãe hipertensa
+Nega doenças genéticas conhecidas
+Medicações em uso:
+Losartana 50 mg/dia
+Dipirona 500 mg conforme necessidade
+
+
+4. Sintomas Descritos pelo Paciente
+Tosse produtiva (diária, intensa)
+Febre persistente
+Dispneia aos esforços
+Dor torácica pleurítica
+Fadiga intensa
+Gravidade: moderada a grave
+Frequência: contínua nos últimos 5 dias
+
+
+5. Exame Físico
+Aspecto geral:
+Paciente em regular estado geral, prostrado, consciente e orientado.
+Pele e mucosas:
+Mucosas hipocoradas 1+/4, sem icterícia ou cianose periférica.
+Sistema cardiovascular:
+Ritmo cardíaco regular, taquicárdico, sem sopros audíveis.
+Sistema respiratório:
+Expansibilidade reduzida em base direita
+Estertores crepitantes em base pulmonar direita
+Murmúrio vesicular diminuído à direita
+Sistema neurológico:
+Sem déficits focais, Glasgow 15.
+Sistema musculoesquelético:
+Sem alterações relevantes.
+Sistema digestivo:
+Abdome plano, flácido, indolor, sem visceromegalias.
+
+
+6. Exames Complementares
+Laboratoriais:
+Hemograma:
+Leucócitos: 16.500/mm³ (neutrofilia)
+Hemoglobina: 13,8 g/dL
+Plaquetas: 280.000/mm³
+PCR: 12 mg/dL (elevada)
+Ureia e creatinina: normais
+Gasometria arterial: hipoxemia leve
+Imagem:
+Raio-X de tórax: consolidação em lobo inferior direito
+Tomografia de tórax: consolidação alveolar segmentar compatível com pneumonia bacteriana
+Exames funcionais:
+Oximetria de pulso persistente <92% em ar ambiente
+Exames genéticos:
+Não realizados (não indicados)
+
+
+7. Hipóteses Diagnósticas
+Diagnósticos diferenciais:
+Pneumonia viral
+Tuberculose pulmonar
+Tromboembolismo pulmonar
+Exacerbação infecciosa de DPOC
+Diagnóstico final confirmado:
+👉 Pneumonia adquirida na comunidade, provável etiologia bacteriana (Streptococcus pneumoniae)
+
+
+8. Tratamento e Evolução
+Tratamentos realizados:
+Internação hospitalar
+Antibioticoterapia intravenosa (ceftriaxona + azitromicina)
+Oxigenoterapia por cateter nasal
+Antitérmico e hidratação venosa
+Resposta ao tratamento:
+Melhora clínica progressiva após 72 horas, com redução da febre e melhora da saturação de O₂.
+Complicações observadas:
+Nenhuma até o momento
+Prognóstico:
+Bom, com expectativa de alta hospitalar em 5–7 dias.
+
+
+9. Referências / Classificação
+CID-10:
+J18.9 – Pneumonia, não especificada
+Termos HPO (Human Phenotype Ontology):
+HP:0002090 – Pneumonia
+HP:0001945 – Febre
+HP:0002094 – Dispneia
+HP:0002104 – Tosse
+HP:0031245 – Hipoxemia
